@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ロジック職人（MonoGrid）- 広告なし・完全オフラインの和風お絵かきロジック</title>
+  <style>
+    :root {
+      --washi: #FAF6EE;
+      --washi-card: #FFFFFF;
+      --sumi: #1C1F26;
+      --sumi-sub: #5A5F6B;
+      --shu: #D93829;
+      --matcha: #3B7A57;
+      --border: #E5DEC9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--washi);
+      color: var(--sumi);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      border-bottom: 2px solid var(--sumi); padding-bottom: 18px; margin-bottom: 32px; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .hanko {
+      width: 44px; height: 44px; border: 3px solid var(--shu); color: var(--shu);
+      border-radius: 8px; display: grid; place-items: center; font-weight: 900; font-size: 20px;
+      background: rgba(217, 56, 41, 0.06);
+    }
+    .brand-title { font-size: 22px; font-weight: 800; letter-spacing: 0.04em; }
+    nav a {
+      color: var(--sumi); text-decoration: none; font-size: 14px; font-weight: 600;
+      margin-left: 16px; border-bottom: 1px solid transparent;
+    }
+    nav a:hover { border-bottom-color: var(--shu); color: var(--shu); }
+    .hero {
+      background: var(--washi-card); border: 1.5px solid var(--border); border-radius: 18px;
+      padding: 36px 28px; margin-bottom: 28px; box-shadow: 0 8px 24px rgba(28,31,38,0.05);
+    }
+    .tag {
+      display: inline-block; background: var(--matcha); color: #fff; font-size: 12px;
+      font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: 28px; line-height: 1.35; margin-bottom: 12px; }
+    .lead { color: var(--sumi-sub); font-size: 16px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card {
+      background: var(--washi-card); border: 1.5px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .card h2 { font-size: 17px; margin-bottom: 8px; color: var(--sumi); }
+    .card p { font-size: 14px; color: var(--sumi-sub); }
+    .en-box {
+      background: #F3EDE0; border-left: 4px solid var(--sumi); border-radius: 8px;
+      padding: 20px 22px; margin-top: 24px;
+    }
+    .en-box h3 { font-size: 16px; margin-bottom: 8px; }
+    .en-box p { font-size: 14px; color: var(--sumi-sub); }
+    footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--sumi-sub); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+    footer a { color: var(--sumi); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="hanko">職</div>
+        <div>
+          <div class="brand-title">ロジック職人 · MonoGrid</div>
+          <div style="font-size:12px;color:var(--sumi-sub);">広告ゼロ・完全オフラインの和風お絵かきロジック</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">ホーム / Home</a>
+        <a href="privacy-policy.html">プライバシー / Privacy</a>
+        <a href="terms.html">利用規約 / Terms</a>
+        <a href="support.html">サポート / Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="tag">iOS / iPadOS 17.0+ · 広告なし · オフライン完結</span>
+      <h1>解き味だけで勝負する、和紙と墨のイラストロジック。</h1>
+      <p class="lead">
+        動画広告の待ち時間も、スタミナ制限も、仮置き運ゲーも一切なし。<br />
+        厳選された和風ドット絵 <strong>150ステージ</strong> はすべて論理検証アルゴリズムで「一意解（推測不要）」を証明済みです。
+      </p>
+      <p style="font-size:14px;color:var(--sumi-sub);">
+        入門（5×5）30問＋初級（8×8）6問の計36問＋毎日変わる「今日のロジック」を無料でお楽しみいただけます。
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. 広告・スタミナ完全ゼロ</h2>
+        <p>クリアごとの強制CMや通信エラーによるフリーズはありません。地下鉄や機内でも起動1秒で即プレイできます。</p>
+      </div>
+      <div class="card">
+        <h2>2. 全150問・100%論理一意解</h2>
+        <p>富士山・招き猫・桜・寿司・柴犬など日本の四季と縁起物を収録。Line-Solverにより推測なしの完全論理クリアを保証します。</p>
+      </div>
+      <div class="card">
+        <h2>3. 和紙×墨の高視認性デザイン</h2>
+        <p>確定数字の自動グレーアウト、×印自動補完、十字ハイライト、4種の和風テーマ（和紙・深墨・桜・抹茶）を搭載しています。</p>
+      </div>
+    </section>
+
+    <section class="en-box">
+      <h3>English Overview — MonoGrid (ロジック職人)</h3>
+      <p>
+        MonoGrid is an ad-free, 100% offline Japanese Washi-themed Nonogram (Picross) puzzle game for iPhone and iPad.
+        Every one of the 150 handcrafted Japanese pixel-art puzzles is algorithmically verified to be 100% logically solvable with a unique solution—no guessing required.
+        Enjoy 36 free stages plus a deterministic Daily Logic puzzle offline, or unlock all 150 stages and themes with a one-time Lifetime purchase or Pro pass.
+      </p>
+    </section>
+
+    <footer>
+      <div>© 2026 ロジック職人 MonoGrid · Contact: <a href="mailto:sg12101517@gmail.com">sg12101517@gmail.com</a></div>
+      <div>
+        <a href="privacy-policy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Use</a> ·
+        <a href="support.html">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
